@@ -204,7 +204,7 @@
   "posted": "2026-11-27T00:00:00+09:00",
   "deadline": "2026-12-06T23:59:00+09:00",
   "via": "공식 채용사이트",
-  "career": "신입",
+  "career": "",
   "job_type": "수시"
  },
  {
@@ -483,6 +483,14 @@
   "deadline": "2026-12-31T23:59:00+09:00",
   "via": "공식 채용사이트",
   "job_type": "상시채용"
+ },
+ {
+  "bank": "kb",
+  "title": "[송파구청(점)] KB국민은행 \"영업점 텔러(파트타이머)\" 채용 공고_강남영업추진그룹",
+  "link": "https://recruit.incruit.com/kbstar/job/2611300013",
+  "posted": "2026-11-30T00:00:00+09:00",
+  "deadline": "2026-12-31T23:59:00+09:00",
+  "via": "공식 채용사이트"
  },
  {
   "bank": "kb",
@@ -969,6 +977,15 @@
  },
  {
   "bank": "toss",
+  "title": "Communications Manager",
+  "link": "https://toss.im/career/job-detail?gh_jid=7701589003",
+  "posted": null,
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
   "title": "Consumer Protection Manager",
   "link": "https://toss.im/career/job-detail?gh_jid=7830494003",
   "posted": null,
@@ -1059,24 +1076,6 @@
  },
  {
   "bank": "toss",
-  "title": "Security Researcher",
-  "link": "https://toss.im/career/job-detail?gh_jid=5847765003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Security Researcher",
-  "link": "https://toss.im/career/job-detail?gh_jid=7985037003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
   "title": "STR Monitoring Specialist",
   "link": "https://toss.im/career/job-detail?gh_jid=5015455003",
   "posted": null,
@@ -1128,15 +1127,6 @@
   "deadline": null,
   "via": "공식 채용사이트",
   "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "자금 운영 담당자 (일반계약직)",
-  "link": "https://toss.im/career/job-detail?gh_jid=8217449003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "계약직"
  },
  {
   "bank": "toss",
@@ -1457,6 +1447,15 @@
   "bank": "toss",
   "title": "Talent Development Specialist",
   "link": "https://toss.im/career/job-detail?gh_jid=8016620003",
+  "posted": null,
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "job_type": "계약직"
+ },
+ {
+  "bank": "toss",
+  "title": "Treasury Operations Specialist",
+  "link": "https://toss.im/career/job-detail?gh_jid=8217449003",
   "posted": null,
   "deadline": null,
   "via": "공식 채용사이트",
