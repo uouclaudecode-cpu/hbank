@@ -1,42 +1,6 @@
 [
  {
   "bank": "kakao",
-  "title": "여신관리 운영 업무 담당자 (계약직)",
-  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=272884",
-  "posted": "2026-11-18T00:00:00+09:00",
-  "deadline": "2026-11-30T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "Service & Biz"
- },
- {
-  "bank": "kakao",
-  "title": "STR 모니터링 담당자 (계약직)",
-  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=238675",
-  "posted": "2026-01-01T00:00:00+09:00",
-  "deadline": "2026-11-30T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "Compliance"
- },
- {
-  "bank": "kyongnam",
-  "title": "BNK경남은행 여신관리부 계약직(사무행원) 신규 채용",
-  "link": "https://knbank.recruiter.co.kr/career/jobs/135459",
-  "posted": "2026-11-24T00:00:00+09:00",
-  "deadline": "2026-11-30T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "career": "신입",
-  "job_type": "수시"
- },
- {
-  "bank": "woori",
-  "title": "우리은행 WM포트폴리오 영업지원 전문직(WM그룹) 채용공고",
-  "link": "https://recruit.incruit.com/wooribank/job/2610210004",
-  "posted": "2026-11-02T09:00:00+09:00",
-  "deadline": "2026-11-30T23:59:00+09:00",
-  "via": "공식 채용사이트"
- },
- {
-  "bank": "kakao",
   "title": "금융업무 기획 및 운영 담당자 (채용연계형 인턴)",
   "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=272465",
   "posted": "2026-11-18T11:00:00+09:00",
@@ -253,6 +217,16 @@
   "job_type": "정규직"
  },
  {
+  "bank": "shinhan",
+  "title": "[신한은행] 2026년 운전원 경력직 채용 공고",
+  "link": "https://shinhan.recruiter.co.kr/career/jobs/135618",
+  "posted": "2026-12-01T09:00:00+09:00",
+  "deadline": "2026-12-08T23:00:00+09:00",
+  "via": "공식 채용사이트",
+  "career": "경력",
+  "job_type": "상시"
+ },
+ {
   "bank": "kakao",
   "title": "네트워크 아키텍트",
   "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=273846",
@@ -389,6 +363,23 @@
   "job_type": "Management"
  },
  {
+  "bank": "toss",
+  "title": "토스뱅크 인프라 전직군 집중 채용 (~12/14)",
+  "link": "https://toss.im/career/job-detail?gh_jid=8209047003",
+  "posted": null,
+  "deadline": "2026-12-14T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "woori",
+  "title": "우리은행 사회공헌부 전문직(학예사) 채용 공고",
+  "link": "https://recruit.incruit.com/wooribank/job/2611250019",
+  "posted": "2026-12-01T00:00:00+09:00",
+  "deadline": "2026-12-14T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
   "bank": "kakao",
   "title": "제휴 상품 및 서비스 운영 담당자 (계약직)",
   "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=273332",
@@ -414,6 +405,26 @@
   "deadline": "2026-12-15T23:59:00+09:00",
   "via": "공식 채용사이트",
   "job_type": "Core Banking"
+ },
+ {
+  "bank": "kdb",
+  "title": "한국산업은행 전문직원(보안 및 비상대비) 채용공고",
+  "link": "https://recruit.kdb.co.kr",
+  "posted": "2026-12-01T23:59:00+09:00",
+  "deadline": "2026-12-15T23:59:00+09:00",
+  "via": "잡알리오",
+  "career": "경력",
+  "job_type": "무기계약직",
+  "location": "서울"
+ },
+ {
+  "bank": "kakao",
+  "title": "ClickHouse 엔지니어",
+  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274022",
+  "posted": "2026-11-30T00:00:00+09:00",
+  "deadline": "2026-12-16T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "Data"
  },
  {
   "bank": "kb",
@@ -1139,15 +1150,6 @@
  },
  {
   "bank": "toss",
-  "title": "자산관리 어시스턴트",
-  "link": "https://toss.im/career/job-detail?gh_jid=7564232003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "단기계약직"
- },
- {
-  "bank": "toss",
   "title": "AIOps Platform Engineer",
   "link": "https://toss.im/career/job-detail?gh_jid=7702581003",
   "posted": null,
@@ -1172,6 +1174,15 @@
   "deadline": null,
   "via": "공식 채용사이트",
   "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Asset Assistant",
+  "link": "https://toss.im/career/job-detail?gh_jid=7564232003",
+  "posted": null,
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "job_type": "단기계약직"
  },
  {
   "bank": "toss",
@@ -1253,6 +1264,24 @@
   "deadline": null,
   "via": "공식 채용사이트",
   "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Finance Manager (자금 결제)",
+  "link": "https://toss.im/career/job-detail?gh_jid=4168355003",
+  "posted": null,
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Finance Settlement Specailist (10년 이상)",
+  "link": "https://toss.im/career/job-detail?gh_jid=8218973003",
+  "posted": null,
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "job_type": "계약직"
  },
  {
   "bank": "toss",
