@@ -1,32 +1,5 @@
 [
  {
-  "bank": "kakao",
-  "title": "금융업무 기획 및 운영 담당자 (채용연계형 인턴)",
-  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=272465",
-  "posted": "2026-11-18T11:00:00+09:00",
-  "deadline": "2026-12-01T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "Customer Service"
- },
- {
-  "bank": "kakao",
-  "title": "신사업 서비스 기획 및 운영 담당자 (계약직)",
-  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=272060",
-  "posted": "2026-11-10T00:00:00+09:00",
-  "deadline": "2026-12-01T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "Service & Biz"
- },
- {
-  "bank": "kakao",
-  "title": "서비스 기획자 - 여신",
-  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=261109",
-  "posted": "2026-07-24T00:00:00+09:00",
-  "deadline": "2026-12-01T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "Service & Biz"
- },
- {
   "bank": "kb",
   "title": "2026년 하반기 퇴직직원 재채용(여신정책부 업무상담 HelpDesk) 공고",
   "link": "https://recruit.incruit.com/kbstar/job/2611100024",
@@ -227,6 +200,40 @@
   "job_type": "상시"
  },
  {
+  "bank": "woori",
+  "title": "우리은행 부동산금융디지털센터/여신지원그룹/기업경영개선부/안전관리부 지원업무전문역(퇴직인력) 채용공고",
+  "link": "https://recruit.incruit.com/wooribank/job/2605280018",
+  "posted": "2026-12-01T17:00:00+09:00",
+  "deadline": "2026-12-09T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "woori",
+  "title": "우리은행 소호사업부/여신관리부/정보보호부/WM그룹 지원업무 전문역(퇴직인력) 채용공고",
+  "link": "https://recruit.incruit.com/wooribank/job/2511280009",
+  "posted": "2026-12-01T17:00:00+09:00",
+  "deadline": "2026-12-09T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "woori",
+  "title": "우리은행 검사총괄부/소비자보호부/리테일영업총괄부 지원업무 전문역(퇴직인력) 채용공고",
+  "link": "https://recruit.incruit.com/wooribank/job/2511280006",
+  "posted": "2026-12-01T16:55:00+09:00",
+  "deadline": "2026-12-09T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "busan",
+  "title": "BNK부산은행 사무지원 및 연체채권 추심 계약직 채용공고",
+  "link": "https://busanbank.recruiter.co.kr/career/jobs/136109",
+  "posted": "2026-12-01T12:00:00+09:00",
+  "deadline": "2026-12-10T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "career": "",
+  "job_type": "경영기획 · 지원 · 서비스 · 고객지원"
+ },
+ {
   "bank": "kakao",
   "title": "네트워크 아키텍트",
   "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=273846",
@@ -419,6 +426,15 @@
  },
  {
   "bank": "kakao",
+  "title": "사내 서비스 백엔드 엔지니어 (채용연계형 인턴)",
+  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274032",
+  "posted": "2026-12-02T00:00:00+09:00",
+  "deadline": "2026-12-16T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "Engineering"
+ },
+ {
+  "bank": "kakao",
   "title": "ClickHouse 엔지니어",
   "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274022",
   "posted": "2026-11-30T00:00:00+09:00",
@@ -452,9 +468,9 @@
  },
  {
   "bank": "kakao",
-  "title": "광고 세일즈 운영 담당자 (계약직)",
-  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=273722",
-  "posted": "2026-11-26T00:00:00+09:00",
+  "title": "콘텐츠 제작 어시스턴트 (체험형 인턴)",
+  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=273858",
+  "posted": "2026-11-27T00:00:00+09:00",
   "deadline": "2026-12-17T23:59:00+09:00",
   "via": "공식 채용사이트",
   "job_type": "Service & Biz"
@@ -470,9 +486,9 @@
  },
  {
   "bank": "kakao",
-  "title": "콘텐츠 제작 어시스턴트 (체험형 인턴)",
-  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=273858",
-  "posted": "2026-11-27T00:00:00+09:00",
+  "title": "광고 세일즈 운영 담당자 (계약직)",
+  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=273722",
+  "posted": "2026-11-26T00:00:00+09:00",
   "deadline": "2026-12-17T23:59:00+09:00",
   "via": "공식 채용사이트",
   "job_type": "Service & Biz"
@@ -488,12 +504,29 @@
  },
  {
   "bank": "kakao",
+  "title": "자금세탁방지(AML) 담당자 (계약직)",
+  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=238675",
+  "posted": "2026-01-01T00:00:00+09:00",
+  "deadline": "2026-12-31T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "Compliance"
+ },
+ {
+  "bank": "kakao",
   "title": "카카오뱅크 인재풀 등록",
   "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=203574",
   "posted": "2025-01-01T00:00:00+09:00",
   "deadline": "2026-12-31T23:59:00+09:00",
   "via": "공식 채용사이트",
   "job_type": "상시채용"
+ },
+ {
+  "bank": "kb",
+  "title": "(광명사거리)  KB국민은행 \"영업점 텔러(파트타이머)\" 채용 공고_강남영업추진그룹",
+  "link": "https://recruit.incruit.com/kbstar/job/2612010011",
+  "posted": "2026-12-01T00:00:00+09:00",
+  "deadline": "2026-12-31T23:59:00+09:00",
+  "via": "공식 채용사이트"
  },
  {
   "bank": "kb",
@@ -532,6 +565,14 @@
   "title": "[개포중앙(점)] KB국민은행 \"영업점 텔러(파트타이머)\" 채용 공고_강남영업추진그룹",
   "link": "https://recruit.incruit.com/kbstar/job/2611090006",
   "posted": "2026-11-09T00:00:00+09:00",
+  "deadline": "2026-12-31T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "(광명사거리)KB국민은행 \"영업점 텔러(파트타이머)\" 채용 공고_강남영업추진그룹",
+  "link": "https://recruit.incruit.com/kbstar/job/2609160007",
+  "posted": "2026-12-01T00:00:00+09:00",
   "deadline": "2026-12-31T23:59:00+09:00",
   "via": "공식 채용사이트"
  },
@@ -883,6 +924,16 @@
  },
  {
   "bank": "kbank",
+  "title": "지출 담당자",
+  "link": "https://kbank.recruiter.co.kr/career/jobs/134977",
+  "posted": "2026-12-01T00:00:00+09:00",
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "career": "",
+  "job_type": "Management"
+ },
+ {
+  "bank": "kbank",
   "title": "금융 후선업무 담당자",
   "link": "https://kbank.recruiter.co.kr/career/jobs/134839",
   "posted": "2026-11-26T00:00:00+09:00",
@@ -1006,6 +1057,15 @@
  },
  {
   "bank": "toss",
+  "title": "Data Analyst",
+  "link": "https://toss.im/career/job-detail?gh_jid=7998884003",
+  "posted": null,
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
   "title": "Data Engineer",
   "link": "https://toss.im/career/job-detail?gh_jid=4695176003",
   "posted": null,
@@ -1035,6 +1095,15 @@
   "bank": "toss",
   "title": "IT Governance Manager",
   "link": "https://toss.im/career/job-detail?gh_jid=8042416003",
+  "posted": null,
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Legal Counsel",
+  "link": "https://toss.im/career/job-detail?gh_jid=6050825003",
   "posted": null,
   "deadline": null,
   "via": "공식 채용사이트",
