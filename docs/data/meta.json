@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:26:48.910184+09:00",
+ "updated": "2026-12-06T16:27:31.054568+09:00",
  "sources": {
   "google_news": true,
   "naver": true,
@@ -10,7 +10,7 @@
  "naver_status": {
   "requests": 53,
   "items": 5300,
-  "kept": 2074,
+  "kept": 1955,
   "error": "",
   "mode": "hub",
   "fields": [
