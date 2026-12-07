@@ -412,6 +412,22 @@
   "job_type": "AI"
  },
  {
+  "bank": "kb",
+  "title": "KB국민은행 [ 수탁 기준가검증 및 회계 ] 전문직무직원 채용",
+  "link": "https://recruit.incruit.com/kbstar/job/2612030017",
+  "posted": "2026-12-07T00:00:00+09:00",
+  "deadline": "2026-12-20T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "KB국민은행 [ 콜인프라 서버개발 ] 전문직무직원 채용",
+  "link": "https://recruit.incruit.com/kbstar/job/2611270018",
+  "posted": "2026-12-07T00:00:00+09:00",
+  "deadline": "2026-12-20T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
   "bank": "ibk",
   "title": "IBK기업은행 준정규직(경비(시설관리)) 채용공고",
   "link": "https://ibk.incruit.com",
@@ -502,14 +518,6 @@
  },
  {
   "bank": "kb",
-  "title": "(선릉역종합금융센터) KB국민은행 \"영업점 텔러(파트타이머)\" 채용 공고_강남영업추진그룹",
-  "link": "https://recruit.incruit.com/kbstar/job/2608100020",
-  "posted": "2026-10-23T00:00:00+09:00",
-  "deadline": "2026-12-31T23:59:00+09:00",
-  "via": "공식 채용사이트"
- },
- {
-  "bank": "kb",
   "title": "[수도권] KB국민은행 [기업금융 파트타이머] 상시 Pool 모집",
   "link": "https://recruit.incruit.com/kbstar/job/2608050002",
   "posted": "2026-09-23T00:00:00+09:00",
@@ -592,6 +600,42 @@
  },
  {
   "bank": "kb",
+  "title": "[수도권] KB국민은행 PT(영업점 텔러) 긴급채용(성남하이테크밸리종합금융센터)",
+  "link": "https://recruit.incruit.com/kbstar/job/2612070021",
+  "posted": "2026-12-07T00:00:00+09:00",
+  "deadline": "2027-02-04T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "[수도권] KB국민은행 PT(스마트 어드바이저) 긴급채용(당정동점)",
+  "link": "https://recruit.incruit.com/kbstar/job/2612070020",
+  "posted": "2026-12-07T00:00:00+09:00",
+  "deadline": "2027-02-04T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kbank",
+  "title": "사내 변호사",
+  "link": "https://kbank.recruiter.co.kr/career/jobs/136754",
+  "posted": "2026-12-07T00:00:00+09:00",
+  "deadline": "2027-03-31T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "career": "경력",
+  "job_type": "Management"
+ },
+ {
+  "bank": "kbank",
+  "title": "세무 담당자",
+  "link": "https://kbank.recruiter.co.kr/career/jobs/136756",
+  "posted": "2026-12-07T00:00:00+09:00",
+  "deadline": "2027-03-31T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "career": "",
+  "job_type": "Management"
+ },
+ {
+  "bank": "kb",
   "title": "[영등포구청(점)] KB국민은행 \"영업점 텔러(파트타이머)\" 채용 공고_강남영업추진그룹",
   "link": "https://recruit.incruit.com/kbstar/job/2612020008",
   "posted": "2026-12-02T00:00:00+09:00",
@@ -604,6 +648,14 @@
   "link": "https://recruit.incruit.com/kbstar/job/2612040004",
   "posted": "2026-12-04T00:00:00+09:00",
   "deadline": "2027-06-02T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "(광명사거리)  KB국민은행 \"영업점 텔러(파트타이머)\" 채용 공고_강남영업추진그룹",
+  "link": "https://recruit.incruit.com/kbstar/job/2612010011",
+  "posted": "2026-12-07T00:00:00+09:00",
+  "deadline": "2027-06-05T23:59:00+09:00",
   "via": "공식 채용사이트"
  },
  {
