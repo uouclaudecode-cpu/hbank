@@ -1,15 +1,5 @@
 [
  {
-  "bank": "shinhan",
-  "title": "[신한은행] 2026년 운전원 경력직 채용 공고",
-  "link": "https://shinhan.recruiter.co.kr/career/jobs/135618",
-  "posted": "2026-12-01T09:00:00+09:00",
-  "deadline": "2026-12-08T23:00:00+09:00",
-  "via": "공식 채용사이트",
-  "career": "경력",
-  "job_type": "상시"
- },
- {
   "bank": "woori",
   "title": "우리은행 부동산금융디지털센터/여신지원그룹/기업경영개선부/안전관리부 지원업무전문역(퇴직인력) 채용공고",
   "link": "https://recruit.incruit.com/wooribank/job/2605280018",
@@ -304,6 +294,16 @@
   "location": "서울"
  },
  {
+  "bank": "shinhan",
+  "title": "[신한은행] (26-12) 김포공항/청주공항 환전소 업무지원계약인력 채용",
+  "link": "https://shinhan.recruiter.co.kr/career/jobs/136906",
+  "posted": "2026-12-08T15:00:00+09:00",
+  "deadline": "2026-12-16T22:00:00+09:00",
+  "via": "공식 채용사이트",
+  "career": "신입",
+  "job_type": "수시"
+ },
+ {
   "bank": "kakao",
   "title": "사내 서비스 백엔드 엔지니어 (채용연계형 인턴)",
   "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274032",
@@ -555,14 +555,6 @@
  },
  {
   "bank": "kb",
-  "title": "(공고지역 본문 참고) KB국민은행 \"스마트 어드바이저\" 상시 Pool 모집_강남영업추진그룹",
-  "link": "https://recruit.incruit.com/kbstar/job/2602100005",
-  "posted": "2026-10-06T00:00:00+09:00",
-  "deadline": "2026-12-31T23:59:00+09:00",
-  "via": "공식 채용사이트"
- },
- {
-  "bank": "kb",
   "title": "(공고지역 본문 참고) KB국민은행 \"영업점 텔러(파트타이머)\" 상시 Pool 모집_강남영업추진그룹",
   "link": "https://recruit.incruit.com/kbstar/job/2602100004",
   "posted": "2026-10-06T00:00:00+09:00",
@@ -653,6 +645,22 @@
   "link": "https://recruit.incruit.com/kbstar/job/2612010011",
   "posted": "2026-12-07T00:00:00+09:00",
   "deadline": "2027-06-05T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "[영남] 2027년 KB국민은행 [스마트 어드바이저] 모집",
+  "link": "https://recruit.incruit.com/kbstar/job/2602040027",
+  "posted": "2026-12-08T00:00:00+09:00",
+  "deadline": "2027-06-06T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "[영남] KB국민은행 영업점 텔러(파트타이머) 상시 Pool 모집",
+  "link": "https://recruit.incruit.com/kbstar/job/2506200003",
+  "posted": "2026-12-08T00:00:00+09:00",
+  "deadline": "2027-06-06T23:59:00+09:00",
   "via": "공식 채용사이트"
  },
  {
@@ -1307,7 +1315,7 @@
  },
  {
   "bank": "toss",
-  "title": "Finance Settlement Specialist(10년 이상)",
+  "title": "Finance Settlement Specialist",
   "link": "https://toss.im/career/job-detail?gh_jid=8218973003",
   "posted": null,
   "deadline": null,
