@@ -294,6 +294,16 @@
   "location": "서울"
  },
  {
+  "bank": "kyongnam",
+  "title": "BNK경남은행 SNS 홍보담당자(사무행원) 채용",
+  "link": "https://knbank.recruiter.co.kr/career/jobs/136894",
+  "posted": "2026-12-09T00:00:00+09:00",
+  "deadline": "2026-12-15T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "career": "",
+  "job_type": "수시"
+ },
+ {
   "bank": "shinhan",
   "title": "[신한은행] (26-12) 김포공항/청주공항 환전소 업무지원계약인력 채용",
   "link": "https://shinhan.recruiter.co.kr/career/jobs/136906",
@@ -320,6 +330,14 @@
   "deadline": "2026-12-16T23:59:00+09:00",
   "via": "공식 채용사이트",
   "job_type": "Data"
+ },
+ {
+  "bank": "kb",
+  "title": "2027년 상반기 자금세탁방지부 퇴직직원 재채용 [자금세탁방지업무]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090009",
+  "posted": "2026-12-09T18:00:00+09:00",
+  "deadline": "2026-12-16T23:59:00+09:00",
+  "via": "공식 채용사이트"
  },
  {
   "bank": "kb",
@@ -415,6 +433,16 @@
   "posted": "2026-12-07T00:00:00+09:00",
   "deadline": "2026-12-20T23:59:00+09:00",
   "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kyongnam",
+  "title": "BNK경남은행 자금부 계약직 채용",
+  "link": "https://knbank.recruiter.co.kr/career/jobs/137085",
+  "posted": "2026-12-10T00:00:00+09:00",
+  "deadline": "2026-12-20T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "career": "",
+  "job_type": "수시"
  },
  {
   "bank": "ibk",
@@ -581,6 +609,22 @@
  },
  {
   "bank": "kb",
+  "title": "[충청·호남영업추진그룹] 27년 1월 스마트 어드바이저 채용",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090012",
+  "posted": "2026-12-09T00:00:00+09:00",
+  "deadline": "2027-01-04T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "[강남영업추진그룹] 27년 1월 [스마트 어드바이저] 공개채용",
+  "link": "https://recruit.incruit.com/kbstar/job/2602100005",
+  "posted": "2026-12-09T00:00:00+09:00",
+  "deadline": "2027-01-08T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
   "title": "[수도권] KB국민은행 PT(스마트 어드바이저) 긴급채용(소사)",
   "link": "https://recruit.incruit.com/kbstar/job/2612070024",
   "posted": "2026-12-07T00:00:00+09:00",
@@ -637,14 +681,6 @@
   "link": "https://recruit.incruit.com/kbstar/job/2612040004",
   "posted": "2026-12-04T00:00:00+09:00",
   "deadline": "2027-06-02T23:59:00+09:00",
-  "via": "공식 채용사이트"
- },
- {
-  "bank": "kb",
-  "title": "(광명사거리)  KB국민은행 \"영업점 텔러(파트타이머)\" 채용 공고_강남영업추진그룹",
-  "link": "https://recruit.incruit.com/kbstar/job/2612010011",
-  "posted": "2026-12-07T00:00:00+09:00",
-  "deadline": "2027-06-05T23:59:00+09:00",
   "via": "공식 채용사이트"
  },
  {
@@ -1171,15 +1207,6 @@
  },
  {
   "bank": "toss",
-  "title": "수신 상품 Manager",
-  "link": "https://toss.im/career/job-detail?gh_jid=5586214003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
   "title": "여신 상품 Manager (개인대출)",
   "link": "https://toss.im/career/job-detail?gh_jid=4078740003",
   "posted": null,
@@ -1387,8 +1414,26 @@
  },
  {
   "bank": "toss",
+  "title": "수신 상품 Manager",
+  "link": "https://toss.im/career/job-detail?gh_jid=5586214003",
+  "posted": null,
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
   "title": "여신 제도 Manager",
   "link": "https://toss.im/career/job-detail?gh_jid=5417612003",
+  "posted": null,
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "수신 상품 Manager (기업뱅킹)",
+  "link": "https://toss.im/career/job-detail?gh_jid=8152756003",
   "posted": null,
   "deadline": null,
   "via": "공식 채용사이트",
