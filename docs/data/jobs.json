@@ -1,29 +1,5 @@
 [
  {
-  "bank": "woori",
-  "title": "우리은행 부동산금융디지털센터/여신지원그룹/기업경영개선부/안전관리부 지원업무전문역(퇴직인력) 채용공고",
-  "link": "https://recruit.incruit.com/wooribank/job/2605280018",
-  "posted": "2026-12-01T17:00:00+09:00",
-  "deadline": "2026-12-09T23:59:00+09:00",
-  "via": "공식 채용사이트"
- },
- {
-  "bank": "woori",
-  "title": "우리은행 소호사업부/여신관리부/정보보호부/WM그룹 지원업무 전문역(퇴직인력) 채용공고",
-  "link": "https://recruit.incruit.com/wooribank/job/2511280009",
-  "posted": "2026-12-01T17:00:00+09:00",
-  "deadline": "2026-12-09T23:59:00+09:00",
-  "via": "공식 채용사이트"
- },
- {
-  "bank": "woori",
-  "title": "우리은행 검사총괄부/소비자보호부/리테일영업총괄부 지원업무 전문역(퇴직인력) 채용공고",
-  "link": "https://recruit.incruit.com/wooribank/job/2511280006",
-  "posted": "2026-12-01T16:55:00+09:00",
-  "deadline": "2026-12-09T23:59:00+09:00",
-  "via": "공식 채용사이트"
- },
- {
   "bank": "shinhan",
   "title": "2027년 신한은행 동계 체험형 청년인턴 채용",
   "link": "https://shinhan.recruiter.co.kr/career/jobs/136004",
@@ -304,6 +280,150 @@
   "job_type": "수시"
  },
  {
+  "bank": "kb",
+  "title": "2027년 상반기 개인여신지원센터 파트타이머 채용 [(전북) 가계여신 심사·관리]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612100003",
+  "posted": "2026-12-10T09:00:00+09:00",
+  "deadline": "2026-12-16T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "2027년 상반기 기업상품부 퇴직직원 재채용 [정책자금대출 차입 부문]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090037",
+  "posted": "2026-12-10T09:00:00+09:00",
+  "deadline": "2026-12-16T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "2027년 상반기 업무지원센터 퇴직직원 재채용 [추심지급 및 결제업무]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090035",
+  "posted": "2026-12-10T09:00:00+09:00",
+  "deadline": "2026-12-16T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "2027년 상반기 기업디지털영업부(P) 퇴직직원 재채용 [비대면 기업대출 대고객 상담]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090034",
+  "posted": "2026-12-10T09:00:00+09:00",
+  "deadline": "2026-12-16T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "2027년 상반기 여신관리부 퇴직직원 재채용 [채무조정 전담조직 지원]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090033",
+  "posted": "2026-12-10T09:00:00+09:00",
+  "deadline": "2026-12-16T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "2027년 상반기 준법추진부 퇴직직원 재채용 [자점검사 전담자 부문]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090038",
+  "posted": "2026-12-10T09:00:00+09:00",
+  "deadline": "2026-12-16T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "2027년 상반기 준법추진부 퇴직직원 재채용 [명령휴가 점검, 전산모니터링, 녹취모니터링]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090032",
+  "posted": "2026-12-10T09:00:00+09:00",
+  "deadline": "2026-12-16T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "2027년 상반기 정보보호부 퇴직직원 재채용 [개인정보보호 실태 점검]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090027",
+  "posted": "2026-12-10T09:00:00+09:00",
+  "deadline": "2026-12-16T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "2027년 상반기 자금세탁방지부 퇴직직원 재채용 [자금세탁방지업무]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090026",
+  "posted": "2026-12-10T09:00:00+09:00",
+  "deadline": "2026-12-16T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "2027년 상반기 외환업무부 퇴직직원 재채용 [외환업무 지원]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090025",
+  "posted": "2026-12-10T09:00:00+09:00",
+  "deadline": "2026-12-16T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "2027년 상반기 연금상품부 퇴직직원 재채용 [퇴직연금 자산관리 컨설팅]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090039",
+  "posted": "2026-12-10T09:00:00+09:00",
+  "deadline": "2026-12-16T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "2027년 상반기 연금상품부 퇴직직원 재채용 [퇴직연금 OP 업무지원]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090023",
+  "posted": "2026-12-10T09:00:00+09:00",
+  "deadline": "2026-12-16T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "2027년 상반기 여신관리지원센터 퇴직직원 재채용 [여신사후관리]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090022",
+  "posted": "2026-12-10T09:00:00+09:00",
+  "deadline": "2026-12-16T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "2027년 상반기 신용감리부 퇴직직원 재채용 [자금용도외 유용 사후점검 적정성 모니터링]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090021",
+  "posted": "2026-12-10T09:00:00+09:00",
+  "deadline": "2026-12-16T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "2027년 상반기 모바일사업부(P) 퇴직직원 재채용 [이동통신 이용자보호 담당자]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090020",
+  "posted": "2026-12-10T09:00:00+09:00",
+  "deadline": "2026-12-16T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "2027년 상반기 개인여신지원센터 퇴직직원 재채용 [(서울) 가계여신 심사·관리]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090019",
+  "posted": "2026-12-10T09:00:00+09:00",
+  "deadline": "2026-12-16T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "2027년 상반기 개인여신지원센터 퇴직직원 재채용 [(부산) 가계여신 심사·관리]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090018",
+  "posted": "2026-12-10T09:00:00+09:00",
+  "deadline": "2026-12-16T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "2027년 상반기 WM투자상품부 퇴직직원 재채용 [펀드 수시공시]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612090017",
+  "posted": "2026-12-10T09:00:00+09:00",
+  "deadline": "2026-12-16T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
   "bank": "shinhan",
   "title": "[신한은행] (26-12) 김포공항/청주공항 환전소 업무지원계약인력 채용",
   "link": "https://shinhan.recruiter.co.kr/career/jobs/136906",
@@ -330,14 +450,6 @@
   "deadline": "2026-12-16T23:59:00+09:00",
   "via": "공식 채용사이트",
   "job_type": "Data"
- },
- {
-  "bank": "kb",
-  "title": "2027년 상반기 자금세탁방지부 퇴직직원 재채용 [자금세탁방지업무]",
-  "link": "https://recruit.incruit.com/kbstar/job/2612090009",
-  "posted": "2026-12-09T18:00:00+09:00",
-  "deadline": "2026-12-16T23:59:00+09:00",
-  "via": "공식 채용사이트"
  },
  {
   "bank": "kb",
@@ -1123,15 +1235,6 @@
   "deadline": null,
   "via": "공식 채용사이트",
   "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Privacy Operations Specialist",
-  "link": "https://toss.im/career/job-detail?gh_jid=7569779003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "계약직"
  },
  {
   "bank": "toss",
