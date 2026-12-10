@@ -1,41 +1,5 @@
 [
  {
-  "bank": "shinhan",
-  "title": "2027년 신한은행 동계 체험형 청년인턴 채용",
-  "link": "https://shinhan.recruiter.co.kr/career/jobs/136004",
-  "posted": "2026-12-04T13:30:00+09:00",
-  "deadline": "2026-12-10T14:00:00+09:00",
-  "via": "공식 채용사이트",
-  "career": "신입",
-  "job_type": "인턴"
- },
- {
-  "bank": "kb",
-  "title": "[금융사기예방Unit] 파트타이머 채용 공고 (전기통신금융사기 모니터링_주중 야간)",
-  "link": "https://recruit.incruit.com/kbstar/job/2612040011",
-  "posted": "2026-12-04T00:00:00+09:00",
-  "deadline": "2026-12-10T18:00:00+09:00",
-  "via": "공식 채용사이트"
- },
- {
-  "bank": "kb",
-  "title": "[금융사기예방Unit] 파트타이머 채용 공고 (전기통신금융사기 모니터링_주말)",
-  "link": "https://recruit.incruit.com/kbstar/job/2612040010",
-  "posted": "2026-12-04T00:00:00+09:00",
-  "deadline": "2026-12-10T18:00:00+09:00",
-  "via": "공식 채용사이트"
- },
- {
-  "bank": "busan",
-  "title": "BNK부산은행 사무지원 및 연체채권 추심 계약직 채용공고",
-  "link": "https://busanbank.recruiter.co.kr/career/jobs/136109",
-  "posted": "2026-12-01T12:00:00+09:00",
-  "deadline": "2026-12-10T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "career": "",
-  "job_type": "경영기획 · 지원 · 서비스 · 고객지원"
- },
- {
   "bank": "kakao",
   "title": "네트워크 아키텍트",
   "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=273846",
@@ -1406,15 +1370,6 @@
   "deadline": null,
   "via": "공식 채용사이트",
   "job_type": "계약직"
- },
- {
-  "bank": "toss",
-  "title": "Data Governance Manager",
-  "link": "https://toss.im/career/job-detail?gh_jid=7702489003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
  },
  {
   "bank": "toss",
