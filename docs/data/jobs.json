@@ -1,23 +1,5 @@
 [
  {
-  "bank": "kakao",
-  "title": "네트워크 아키텍트",
-  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=273846",
-  "posted": "2026-11-27T00:00:00+09:00",
-  "deadline": "2026-12-11T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "Infra"
- },
- {
-  "bank": "kakao",
-  "title": "금융기술연구소 홈페이지 콘텐츠 담당자 (계약직)",
-  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=263947",
-  "posted": "2026-08-21T00:00:00+09:00",
-  "deadline": "2026-12-11T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "Strategy"
- },
- {
   "bank": "im",
   "title": "2026년 지원직원(비대면실명확인) 채용",
   "link": "https://im.recruiter.co.kr/career/jobs/136679",
@@ -277,7 +259,7 @@
  },
  {
   "bank": "kb",
-  "title": "2027년 상반기 여신관리부 퇴직직원 재채용 [채무조정 전담조직 지원]",
+  "title": "2027년 상반기 여신관리부 퇴직직원 재채용 [채무조정(신용컨설팅 포함)]",
   "link": "https://recruit.incruit.com/kbstar/job/2612090033",
   "posted": "2026-12-10T09:00:00+09:00",
   "deadline": "2026-12-16T15:00:00+09:00",
@@ -587,6 +569,14 @@
  },
  {
   "bank": "kb",
+  "title": "[기업디지털영업부(P)] 2026년 공급망금융 상담센터 파트타이머 수시채용",
+  "link": "https://recruit.incruit.com/kbstar/job/2612110006",
+  "posted": "2026-12-11T00:00:00+09:00",
+  "deadline": "2026-12-31T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
   "title": "[송파구청(점)] KB국민은행 \"영업점 텔러(파트타이머)\" 채용 공고_강남영업추진그룹",
   "link": "https://recruit.incruit.com/kbstar/job/2611300013",
   "posted": "2026-11-30T00:00:00+09:00",
@@ -721,6 +711,14 @@
   "link": "https://recruit.incruit.com/kbstar/job/2612070020",
   "posted": "2026-12-07T00:00:00+09:00",
   "deadline": "2027-02-04T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "[강남영업추진그룹] 27년 2월 [스마트 어드바이저] 공개채용",
+  "link": "https://recruit.incruit.com/kbstar/job/2612110004",
+  "posted": "2026-12-11T00:00:00+09:00",
+  "deadline": "2027-02-28T23:59:00+09:00",
   "via": "공식 채용사이트"
  },
  {
@@ -1492,6 +1490,24 @@
   "bank": "toss",
   "title": "수신 상품 Manager (기업뱅킹)",
   "link": "https://toss.im/career/job-detail?gh_jid=8152756003",
+  "posted": null,
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "수신 상품 Manager (개인사업자)",
+  "link": "https://toss.im/career/job-detail?gh_jid=8232257003",
+  "posted": null,
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "여신 상품 Manager (주택담보대출)",
+  "link": "https://toss.im/career/job-detail?gh_jid=5872176003",
   "posted": null,
   "deadline": null,
   "via": "공식 채용사이트",
