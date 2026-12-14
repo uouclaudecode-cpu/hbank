@@ -297,14 +297,6 @@
  },
  {
   "bank": "kb",
-  "title": "(공고지역 본문 참고) KB국민은행 스마트어드바이저 인재 Pool",
-  "link": "https://recruit.incruit.com/kbstar/job/2611170002",
-  "posted": "2026-11-17T00:00:00+09:00",
-  "deadline": "2026-12-16T23:59:00+09:00",
-  "via": "공식 채용사이트"
- },
- {
-  "bank": "kb",
   "title": "KB국민은행 영업점 창구 텔러 파트타이머 인재 Pool",
   "link": "https://recruit.incruit.com/kbstar/job/2611170001",
   "posted": "2026-11-17T00:00:00+09:00",
@@ -420,6 +412,573 @@
   "deadline": "2026-12-24T23:59:00+09:00",
   "via": "공식 채용사이트",
   "job_type": "Core Banking"
+ },
+ {
+  "bank": "toss",
+  "title": "AI Manager",
+  "link": "https://toss.im/career/job-detail?gh_jid=8217490003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "AML Manager (KYC 기획 및 운영)",
+  "link": "https://toss.im/career/job-detail?gh_jid=5511044003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "CA Operations Manager",
+  "link": "https://toss.im/career/job-detail?gh_jid=4651099003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Collections Manager",
+  "link": "https://toss.im/career/job-detail?gh_jid=6255661003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Compensation Manager",
+  "link": "https://toss.im/career/job-detail?gh_jid=6228682003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Consumer Protection Manager",
+  "link": "https://toss.im/career/job-detail?gh_jid=7830494003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Data Analyst",
+  "link": "https://toss.im/career/job-detail?gh_jid=7998884003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Data Engineer",
+  "link": "https://toss.im/career/job-detail?gh_jid=4695176003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Data Product Manager (AI)",
+  "link": "https://toss.im/career/job-detail?gh_jid=6675539003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "HRBP",
+  "link": "https://toss.im/career/job-detail?gh_jid=5548248003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "IT Governance Manager",
+  "link": "https://toss.im/career/job-detail?gh_jid=8042416003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Legal Counsel",
+  "link": "https://toss.im/career/job-detail?gh_jid=6050825003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Product Manager (LLM)",
+  "link": "https://toss.im/career/job-detail?gh_jid=7611090003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Product Operations Manager (Ads)",
+  "link": "https://toss.im/career/job-detail?gh_jid=7972062003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Purchasing Manager (IT)",
+  "link": "https://toss.im/career/job-detail?gh_jid=4696989003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Security Audit Manager",
+  "link": "https://toss.im/career/job-detail?gh_jid=5988332003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "STR Monitoring Specialist",
+  "link": "https://toss.im/career/job-detail?gh_jid=5015455003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "계약직"
+ },
+ {
+  "bank": "toss",
+  "title": "UX Researcher",
+  "link": "https://toss.im/career/job-detail?gh_jid=5865632003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Validation Manager (리스크 적합성 검증)",
+  "link": "https://toss.im/career/job-detail?gh_jid=7725883003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Visual Designer (Brand)",
+  "link": "https://toss.im/career/job-detail?gh_jid=8006738003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "여신 상품 Manager (개인대출)",
+  "link": "https://toss.im/career/job-detail?gh_jid=4078740003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "여신 상품 Manager (기업여신 심사)",
+  "link": "https://toss.im/career/job-detail?gh_jid=7621499003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "AIOps Platform Engineer",
+  "link": "https://toss.im/career/job-detail?gh_jid=7702581003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "AML Monitoring Manager",
+  "link": "https://toss.im/career/job-detail?gh_jid=7550111003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Anti-Fraud Manager",
+  "link": "https://toss.im/career/job-detail?gh_jid=7691793003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Asset Assistant",
+  "link": "https://toss.im/career/job-detail?gh_jid=7564232003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "단기계약직"
+ },
+ {
+  "bank": "toss",
+  "title": "Card Operations Specialist",
+  "link": "https://toss.im/career/job-detail?gh_jid=7478795003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "계약직"
+ },
+ {
+  "bank": "toss",
+  "title": "Communications Assistant",
+  "link": "https://toss.im/career/job-detail?gh_jid=5994085003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "단기계약직"
+ },
+ {
+  "bank": "toss",
+  "title": "Credit Rating Modeler",
+  "link": "https://toss.im/career/job-detail?gh_jid=7690345003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Customer Success Manager",
+  "link": "https://toss.im/career/job-detail?gh_jid=5851767003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Customer Success Specialist",
+  "link": "https://toss.im/career/job-detail?gh_jid=7809186003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "계약직"
+ },
+ {
+  "bank": "toss",
+  "title": "Data Manager (Mart)",
+  "link": "https://toss.im/career/job-detail?gh_jid=7566080003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Finance Data System Developer",
+  "link": "https://toss.im/career/job-detail?gh_jid=6434513003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Finance Manager (자금 결제)",
+  "link": "https://toss.im/career/job-detail?gh_jid=4168355003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Finance Settlement Specialist",
+  "link": "https://toss.im/career/job-detail?gh_jid=8218973003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "계약직"
+ },
+ {
+  "bank": "toss",
+  "title": "FX Manager (해외송금)",
+  "link": "https://toss.im/career/job-detail?gh_jid=6603597003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "FX Specialist (해외송금)",
+  "link": "https://toss.im/career/job-detail?gh_jid=7484077003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "계약직"
+ },
+ {
+  "bank": "toss",
+  "title": "Infrastructure Operations Engineer",
+  "link": "https://toss.im/career/job-detail?gh_jid=7702579003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "IT Operations Specialist (Call Infra)(2년 이하)",
+  "link": "https://toss.im/career/job-detail?gh_jid=7736910003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "계약직"
+ },
+ {
+  "bank": "toss",
+  "title": "IT Planning Team Leader",
+  "link": "https://toss.im/career/job-detail?gh_jid=7700016003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Kafka Engineer",
+  "link": "https://toss.im/career/job-detail?gh_jid=8210340003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "KYC Operations Assistant",
+  "link": "https://toss.im/career/job-detail?gh_jid=5918135003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "단기계약직"
+ },
+ {
+  "bank": "toss",
+  "title": "Loan Operations Manager",
+  "link": "https://toss.im/career/job-detail?gh_jid=5267674003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "수신 상품 Manager",
+  "link": "https://toss.im/career/job-detail?gh_jid=5586214003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "여신 제도 Manager",
+  "link": "https://toss.im/career/job-detail?gh_jid=5417612003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "수신 상품 Manager (기업뱅킹)",
+  "link": "https://toss.im/career/job-detail?gh_jid=8152756003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "수신 상품 Manager (개인사업자)",
+  "link": "https://toss.im/career/job-detail?gh_jid=8232257003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "여신 상품 Manager (주택담보대출)",
+  "link": "https://toss.im/career/job-detail?gh_jid=5872176003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "카드상품 Manager (기업뱅킹)",
+  "link": "https://toss.im/career/job-detail?gh_jid=8152755003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Markets & Investment Team Leader",
+  "link": "https://toss.im/career/job-detail?gh_jid=8213831003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "ML Backend Engineer",
+  "link": "https://toss.im/career/job-detail?gh_jid=6600650003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "ML Data Assistant",
+  "link": "https://toss.im/career/job-detail?gh_jid=6025151003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "단기계약직"
+ },
+ {
+  "bank": "toss",
+  "title": "Privacy Protection Team Leader",
+  "link": "https://toss.im/career/job-detail?gh_jid=7992209003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "대외협력 담당자 (Public Affairs Manager)",
+  "link": "https://toss.im/career/job-detail?gh_jid=8220684003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "QA Assistant",
+  "link": "https://toss.im/career/job-detail?gh_jid=8216892003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "단기계약직"
+ },
+ {
+  "bank": "toss",
+  "title": "Recruiting Partner Team Leader",
+  "link": "https://toss.im/career/job-detail?gh_jid=7985003003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Security Analyst",
+  "link": "https://toss.im/career/job-detail?gh_jid=7569891003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Security Audit Team Leader (정보보호 자체감사자)",
+  "link": "https://toss.im/career/job-detail?gh_jid=7725867003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Security Policy Team Leader",
+  "link": "https://toss.im/career/job-detail?gh_jid=8014310003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "System Security Team Leader",
+  "link": "https://toss.im/career/job-detail?gh_jid=7687346003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "Talent Development Specialist",
+  "link": "https://toss.im/career/job-detail?gh_jid=8016620003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "계약직"
+ },
+ {
+  "bank": "toss",
+  "title": "Treasury Operations Specialist",
+  "link": "https://toss.im/career/job-detail?gh_jid=8217449003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "계약직"
+ },
+ {
+  "bank": "toss",
+  "title": "Visual Design Assistant (Product)",
+  "link": "https://toss.im/career/job-detail?gh_jid=8224094003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "단기계약직"
  },
  {
   "bank": "kakao",
@@ -581,14 +1140,6 @@
  },
  {
   "bank": "kb",
-  "title": "[수도권] KB국민은행 PT(스마트 어드바이저) 긴급채용(소사)",
-  "link": "https://recruit.incruit.com/kbstar/job/2612070024",
-  "posted": "2026-12-07T00:00:00+09:00",
-  "deadline": "2027-02-04T23:59:00+09:00",
-  "via": "공식 채용사이트"
- },
- {
-  "bank": "kb",
   "title": "[수도권] KB국민은행 PT(영업점 텔러) 긴급채용(성남하이테크밸리종합금융센터)",
   "link": "https://recruit.incruit.com/kbstar/job/2612070021",
   "posted": "2026-12-07T00:00:00+09:00",
@@ -597,10 +1148,10 @@
  },
  {
   "bank": "kb",
-  "title": "[수도권] KB국민은행 PT(스마트 어드바이저) 긴급채용(당정동점)",
-  "link": "https://recruit.incruit.com/kbstar/job/2612070020",
-  "posted": "2026-12-07T00:00:00+09:00",
-  "deadline": "2027-02-04T23:59:00+09:00",
+  "title": "[수도권] 27년 1월 PT 공개채용(스마트 어드바이저)",
+  "link": "https://recruit.incruit.com/kbstar/job/2612140005",
+  "posted": "2026-12-14T00:00:00+09:00",
+  "deadline": "2027-02-11T23:59:00+09:00",
   "via": "공식 채용사이트"
  },
  {
@@ -988,554 +1539,5 @@
   "via": "공식 채용사이트",
   "career": "신입",
   "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "AI Manager",
-  "link": "https://toss.im/career/job-detail?gh_jid=8217490003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "AML Manager (KYC 기획 및 운영)",
-  "link": "https://toss.im/career/job-detail?gh_jid=5511044003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "CA Operations Manager",
-  "link": "https://toss.im/career/job-detail?gh_jid=4651099003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Collections Manager",
-  "link": "https://toss.im/career/job-detail?gh_jid=6255661003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Consumer Protection Manager",
-  "link": "https://toss.im/career/job-detail?gh_jid=7830494003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Data Analyst",
-  "link": "https://toss.im/career/job-detail?gh_jid=7998884003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Data Engineer",
-  "link": "https://toss.im/career/job-detail?gh_jid=4695176003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Data Product Manager (AI)",
-  "link": "https://toss.im/career/job-detail?gh_jid=6675539003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "HRBP",
-  "link": "https://toss.im/career/job-detail?gh_jid=5548248003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "IT Governance Manager",
-  "link": "https://toss.im/career/job-detail?gh_jid=8042416003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Legal Counsel",
-  "link": "https://toss.im/career/job-detail?gh_jid=6050825003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Product Manager (LLM)",
-  "link": "https://toss.im/career/job-detail?gh_jid=7611090003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Product Operations Manager (Ads)",
-  "link": "https://toss.im/career/job-detail?gh_jid=7972062003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Purchasing Manager (IT)",
-  "link": "https://toss.im/career/job-detail?gh_jid=4696989003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Security Audit Manager",
-  "link": "https://toss.im/career/job-detail?gh_jid=5988332003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "STR Monitoring Specialist",
-  "link": "https://toss.im/career/job-detail?gh_jid=5015455003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "계약직"
- },
- {
-  "bank": "toss",
-  "title": "UX Researcher",
-  "link": "https://toss.im/career/job-detail?gh_jid=5865632003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Validation Manager (리스크 적합성 검증)",
-  "link": "https://toss.im/career/job-detail?gh_jid=7725883003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Visual Designer (Brand)",
-  "link": "https://toss.im/career/job-detail?gh_jid=8006738003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "여신 상품 Manager (개인대출)",
-  "link": "https://toss.im/career/job-detail?gh_jid=4078740003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "여신 상품 Manager (기업여신 심사)",
-  "link": "https://toss.im/career/job-detail?gh_jid=7621499003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "AIOps Platform Engineer",
-  "link": "https://toss.im/career/job-detail?gh_jid=7702581003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "AML Monitoring Manager",
-  "link": "https://toss.im/career/job-detail?gh_jid=7550111003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Anti-Fraud Manager",
-  "link": "https://toss.im/career/job-detail?gh_jid=7691793003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Asset Assistant",
-  "link": "https://toss.im/career/job-detail?gh_jid=7564232003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "단기계약직"
- },
- {
-  "bank": "toss",
-  "title": "Card Operations Specialist",
-  "link": "https://toss.im/career/job-detail?gh_jid=7478795003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "계약직"
- },
- {
-  "bank": "toss",
-  "title": "Communications Assistant",
-  "link": "https://toss.im/career/job-detail?gh_jid=5994085003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "단기계약직"
- },
- {
-  "bank": "toss",
-  "title": "Credit Rating Modeler",
-  "link": "https://toss.im/career/job-detail?gh_jid=7690345003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Customer Success Manager",
-  "link": "https://toss.im/career/job-detail?gh_jid=5851767003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Customer Success Specialist",
-  "link": "https://toss.im/career/job-detail?gh_jid=7809186003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "계약직"
- },
- {
-  "bank": "toss",
-  "title": "Data Manager (Mart)",
-  "link": "https://toss.im/career/job-detail?gh_jid=7566080003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Finance Data System Developer",
-  "link": "https://toss.im/career/job-detail?gh_jid=6434513003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Finance Manager (자금 결제)",
-  "link": "https://toss.im/career/job-detail?gh_jid=4168355003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Finance Settlement Specialist",
-  "link": "https://toss.im/career/job-detail?gh_jid=8218973003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "계약직"
- },
- {
-  "bank": "toss",
-  "title": "FX Manager (해외송금)",
-  "link": "https://toss.im/career/job-detail?gh_jid=6603597003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "FX Specialist (해외송금)",
-  "link": "https://toss.im/career/job-detail?gh_jid=7484077003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "계약직"
- },
- {
-  "bank": "toss",
-  "title": "Infrastructure Operations Engineer",
-  "link": "https://toss.im/career/job-detail?gh_jid=7702579003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "IT Operations Specialist (Call Infra)(2년 이하)",
-  "link": "https://toss.im/career/job-detail?gh_jid=7736910003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "계약직"
- },
- {
-  "bank": "toss",
-  "title": "IT Planning Team Leader",
-  "link": "https://toss.im/career/job-detail?gh_jid=7700016003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Kafka Engineer",
-  "link": "https://toss.im/career/job-detail?gh_jid=8210340003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Loan Operations Manager",
-  "link": "https://toss.im/career/job-detail?gh_jid=5267674003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "수신 상품 Manager",
-  "link": "https://toss.im/career/job-detail?gh_jid=5586214003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "여신 제도 Manager",
-  "link": "https://toss.im/career/job-detail?gh_jid=5417612003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "수신 상품 Manager (기업뱅킹)",
-  "link": "https://toss.im/career/job-detail?gh_jid=8152756003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "수신 상품 Manager (개인사업자)",
-  "link": "https://toss.im/career/job-detail?gh_jid=8232257003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "여신 상품 Manager (주택담보대출)",
-  "link": "https://toss.im/career/job-detail?gh_jid=5872176003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "카드상품 Manager (기업뱅킹)",
-  "link": "https://toss.im/career/job-detail?gh_jid=8152755003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Markets & Investment Team Leader",
-  "link": "https://toss.im/career/job-detail?gh_jid=8213831003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "ML Backend Engineer",
-  "link": "https://toss.im/career/job-detail?gh_jid=6600650003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "ML Data Assistant",
-  "link": "https://toss.im/career/job-detail?gh_jid=6025151003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "단기계약직"
- },
- {
-  "bank": "toss",
-  "title": "Privacy Protection Team Leader",
-  "link": "https://toss.im/career/job-detail?gh_jid=7992209003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "대외협력 담당자 (Public Affairs Manager)",
-  "link": "https://toss.im/career/job-detail?gh_jid=8220684003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "QA Assistant",
-  "link": "https://toss.im/career/job-detail?gh_jid=8216892003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "단기계약직"
- },
- {
-  "bank": "toss",
-  "title": "Recruiting Partner Team Leader",
-  "link": "https://toss.im/career/job-detail?gh_jid=7985003003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Security Analyst",
-  "link": "https://toss.im/career/job-detail?gh_jid=7569891003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Security Audit Team Leader (정보보호 자체감사자)",
-  "link": "https://toss.im/career/job-detail?gh_jid=7725867003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Security Policy Team Leader",
-  "link": "https://toss.im/career/job-detail?gh_jid=8014310003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "System Security Team Leader",
-  "link": "https://toss.im/career/job-detail?gh_jid=7687346003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Talent Development Specialist",
-  "link": "https://toss.im/career/job-detail?gh_jid=8016620003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "계약직"
- },
- {
-  "bank": "toss",
-  "title": "Treasury Operations Specialist",
-  "link": "https://toss.im/career/job-detail?gh_jid=8217449003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "계약직"
- },
- {
-  "bank": "toss",
-  "title": "Visual Design Assistant (Product)",
-  "link": "https://toss.im/career/job-detail?gh_jid=8224094003",
-  "posted": null,
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "job_type": "단기계약직"
  }
 ]
