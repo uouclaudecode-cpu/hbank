@@ -1,49 +1,5 @@
 [
  {
-  "bank": "shinhan",
-  "title": "[신한은행] (26-12) 김포공항/청주공항 환전소 업무지원계약인력 채용",
-  "link": "https://shinhan.recruiter.co.kr/career/jobs/136906",
-  "posted": "2026-12-08T15:00:00+09:00",
-  "deadline": "2026-12-16T22:00:00+09:00",
-  "via": "공식 채용사이트",
-  "career": "신입",
-  "job_type": "수시"
- },
- {
-  "bank": "kakao",
-  "title": "사내 서비스 백엔드 엔지니어 (채용연계형 인턴)",
-  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274032",
-  "posted": "2026-12-02T00:00:00+09:00",
-  "deadline": "2026-12-16T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "Engineering"
- },
- {
-  "bank": "kakao",
-  "title": "ClickHouse 엔지니어",
-  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274022",
-  "posted": "2026-11-30T00:00:00+09:00",
-  "deadline": "2026-12-16T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "Data"
- },
- {
-  "bank": "kb",
-  "title": "[강북] KB국민은행  [기동인력반 파트타이머] 상시 Pool 모집",
-  "link": "https://recruit.incruit.com/kbstar/job/2611170003",
-  "posted": "2026-11-17T00:00:00+09:00",
-  "deadline": "2026-12-16T23:59:00+09:00",
-  "via": "공식 채용사이트"
- },
- {
-  "bank": "kb",
-  "title": "KB국민은행 영업점 창구 텔러 파트타이머 인재 Pool",
-  "link": "https://recruit.incruit.com/kbstar/job/2611170001",
-  "posted": "2026-11-17T00:00:00+09:00",
-  "deadline": "2026-12-16T23:59:00+09:00",
-  "via": "공식 채용사이트"
- },
- {
   "bank": "kakao",
   "title": "콘텐츠 제작 어시스턴트 (체험형 인턴)",
   "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=273858",
