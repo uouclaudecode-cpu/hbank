@@ -131,6 +131,14 @@
   "job_type": "수시"
  },
  {
+  "bank": "kb",
+  "title": "[금융사기예방Unit] 파트타이머 채용 공고 (전기통신금융사기 모니터링_주중 야간)",
+  "link": "https://recruit.incruit.com/kbstar/job/2612170017",
+  "posted": "2026-12-17T18:30:00+09:00",
+  "deadline": "2026-12-23T18:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
   "bank": "kakao",
   "title": "여신업무 도메인 개발자",
   "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274478",
@@ -851,6 +859,14 @@
   "link": "https://recruit.incruit.com/kbstar/job/2612150003",
   "posted": "2026-12-15T00:00:00+09:00",
   "deadline": "2027-02-12T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "[영남] 2027년 스마트매니저 공개채용(포항종합금융센터)",
+  "link": "https://recruit.incruit.com/kbstar/job/2612170012",
+  "posted": "2026-12-17T00:00:00+09:00",
+  "deadline": "2027-02-14T23:59:00+09:00",
   "via": "공식 채용사이트"
  },
  {
