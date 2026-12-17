@@ -1,33 +1,6 @@
 [
  {
   "bank": "kakao",
-  "title": "콘텐츠 제작 어시스턴트 (체험형 인턴)",
-  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=273858",
-  "posted": "2026-11-27T00:00:00+09:00",
-  "deadline": "2026-12-17T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "Service & Biz"
- },
- {
-  "bank": "kakao",
-  "title": "공적/사적구제 운영 담당자 (계약직)",
-  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=273724",
-  "posted": "2026-11-26T00:00:00+09:00",
-  "deadline": "2026-12-17T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "Customer Service"
- },
- {
-  "bank": "kakao",
-  "title": "광고 세일즈 운영 담당자 (계약직)",
-  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=273722",
-  "posted": "2026-11-26T00:00:00+09:00",
-  "deadline": "2026-12-17T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "Service & Biz"
- },
- {
-  "bank": "kakao",
   "title": "인증 라이선스 기획 담당자 (계약직)",
   "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274624",
   "posted": "2026-12-04T00:00:00+09:00",
@@ -312,15 +285,6 @@
  },
  {
   "bank": "toss",
-  "title": "Validation Manager (리스크 적합성 검증)",
-  "link": "https://toss.im/career/job-detail?gh_jid=7725883003",
-  "posted": null,
-  "deadline": "2026-12-27T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
   "title": "Visual Designer (Brand)",
   "link": "https://toss.im/career/job-detail?gh_jid=8006738003",
   "posted": null,
@@ -399,24 +363,6 @@
   "deadline": "2026-12-27T23:59:00+09:00",
   "via": "공식 채용사이트",
   "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Customer Success Manager",
-  "link": "https://toss.im/career/job-detail?gh_jid=5851767003",
-  "posted": null,
-  "deadline": "2026-12-27T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "Customer Success Specialist",
-  "link": "https://toss.im/career/job-detail?gh_jid=7809186003",
-  "posted": null,
-  "deadline": "2026-12-27T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "계약직"
  },
  {
   "bank": "toss",
