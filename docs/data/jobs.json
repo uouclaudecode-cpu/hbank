@@ -204,6 +204,15 @@
  },
  {
   "bank": "toss",
+  "title": "General Affairs Assistant",
+  "link": "https://toss.im/career/job-detail?gh_jid=5699690003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "단기계약직"
+ },
+ {
+  "bank": "toss",
   "title": "HRBP",
   "link": "https://toss.im/career/job-detail?gh_jid=5548248003",
   "posted": null,
@@ -793,6 +802,14 @@
  },
  {
   "bank": "kb",
+  "title": "[강북] KB국민은행  [기동인력반 파트타이머] 상시 Pool 모집",
+  "link": "https://recruit.incruit.com/kbstar/job/2612180005",
+  "posted": "2026-12-18T00:00:00+09:00",
+  "deadline": "2027-01-16T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
   "title": "[수도권] KB국민은행 PT(영업점 텔러) 긴급채용(성남하이테크밸리종합금융센터)",
   "link": "https://recruit.incruit.com/kbstar/job/2612070021",
   "posted": "2026-12-07T00:00:00+09:00",
@@ -1129,6 +1146,16 @@
   "deadline": null,
   "via": "공식 채용사이트",
   "career": "경력",
+  "job_type": "경력"
+ },
+ {
+  "bank": "im",
+  "title": "[iM뱅크] 전문계약직원(AX혁신매니저) 채용 실시",
+  "link": "https://im.recruiter.co.kr/career/jobs/137810",
+  "posted": "2026-12-17T00:00:00+09:00",
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "career": "신입",
   "job_type": "경력"
  },
  {
