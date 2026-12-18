@@ -1,23 +1,5 @@
 [
  {
-  "bank": "kakao",
-  "title": "인증 라이선스 기획 담당자 (계약직)",
-  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274624",
-  "posted": "2026-12-04T00:00:00+09:00",
-  "deadline": "2026-12-18T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "Service & Biz"
- },
- {
-  "bank": "kakao",
-  "title": "LLM 서빙 및 추론 최적화 엔지니어",
-  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=262701",
-  "posted": "2026-08-10T00:00:00+09:00",
-  "deadline": "2026-12-18T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "AI"
- },
- {
   "bank": "busan",
   "title": "부산은행 전문계약직(경력직) 채용[채권ㆍ주식 트레이딩, 금리파생상품, 세무 자문]",
   "link": "https://busanbank.recruiter.co.kr/career/jobs/136790",
