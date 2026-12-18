@@ -105,6 +105,14 @@
  },
  {
   "bank": "kb",
+  "title": "[금융사기예방Unit] 2027년 상반기 파트타이머 채용공고 [전기통신금융사기 지급정지 및 피해구제]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612170018",
+  "posted": "2026-12-18T15:30:00+09:00",
+  "deadline": "2026-12-23T18:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
   "title": "[금융사기예방Unit] 파트타이머 채용 공고 (전기통신금융사기 모니터링_주중 야간)",
   "link": "https://recruit.incruit.com/kbstar/job/2612170017",
   "posted": "2026-12-17T18:30:00+09:00",
@@ -210,6 +218,15 @@
   "deadline": "2026-12-27T23:59:00+09:00",
   "via": "공식 채용사이트",
   "job_type": "단기계약직"
+ },
+ {
+  "bank": "toss",
+  "title": "General Affairs Manager",
+  "link": "https://toss.im/career/job-detail?gh_jid=4717602003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
  },
  {
   "bank": "toss",
@@ -357,15 +374,6 @@
  },
  {
   "bank": "toss",
-  "title": "Card Operations Specialist",
-  "link": "https://toss.im/career/job-detail?gh_jid=7478795003",
-  "posted": null,
-  "deadline": "2026-12-27T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "계약직"
- },
- {
-  "bank": "toss",
   "title": "Credit Rating Modeler",
   "link": "https://toss.im/career/job-detail?gh_jid=7690345003",
   "posted": null,
@@ -404,24 +412,6 @@
   "bank": "toss",
   "title": "Finance Settlement Specialist",
   "link": "https://toss.im/career/job-detail?gh_jid=8218973003",
-  "posted": null,
-  "deadline": "2026-12-27T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "계약직"
- },
- {
-  "bank": "toss",
-  "title": "FX Manager (해외송금)",
-  "link": "https://toss.im/career/job-detail?gh_jid=6603597003",
-  "posted": null,
-  "deadline": "2026-12-27T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "FX Specialist (해외송금)",
-  "link": "https://toss.im/career/job-detail?gh_jid=7484077003",
   "posted": null,
   "deadline": "2026-12-27T23:59:00+09:00",
   "via": "공식 채용사이트",
@@ -633,6 +623,26 @@
   "deadline": "2026-12-27T23:59:00+09:00",
   "via": "공식 채용사이트",
   "job_type": "단기계약직"
+ },
+ {
+  "bank": "shinhan",
+  "title": "[신한은행] 퇴직연금솔루션부 노무사 채용",
+  "link": "https://shinhan.recruiter.co.kr/career/jobs/137795",
+  "posted": "2026-12-18T17:10:00+09:00",
+  "deadline": "2026-12-28T22:00:00+09:00",
+  "via": "공식 채용사이트",
+  "career": "경력",
+  "job_type": "전문인력"
+ },
+ {
+  "bank": "shinhan",
+  "title": "[신한은행] 퇴직연금솔루션부 업무지원계약인력 채용",
+  "link": "https://shinhan.recruiter.co.kr/career/jobs/137802",
+  "posted": "2026-12-18T17:30:00+09:00",
+  "deadline": "2026-12-28T22:00:00+09:00",
+  "via": "공식 채용사이트",
+  "career": "경력",
+  "job_type": "수시"
  },
  {
   "bank": "kakao",
@@ -850,16 +860,6 @@
  },
  {
   "bank": "kbank",
-  "title": "사내 변호사",
-  "link": "https://kbank.recruiter.co.kr/career/jobs/136754",
-  "posted": "2026-12-07T00:00:00+09:00",
-  "deadline": "2027-03-31T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "career": "경력",
-  "job_type": "Management"
- },
- {
-  "bank": "kbank",
   "title": "세무 담당자",
   "link": "https://kbank.recruiter.co.kr/career/jobs/136756",
   "posted": "2026-12-07T00:00:00+09:00",
@@ -869,12 +869,14 @@
   "job_type": "Management"
  },
  {
-  "bank": "kb",
-  "title": "[영등포구청(점)] KB국민은행 \"영업점 텔러(파트타이머)\" 채용 공고_강남영업추진그룹",
-  "link": "https://recruit.incruit.com/kbstar/job/2612020008",
-  "posted": "2026-12-02T00:00:00+09:00",
-  "deadline": "2027-05-31T23:59:00+09:00",
-  "via": "공식 채용사이트"
+  "bank": "kbank",
+  "title": "사내 변호사",
+  "link": "https://kbank.recruiter.co.kr/career/jobs/136754",
+  "posted": "2026-12-07T00:00:00+09:00",
+  "deadline": "2027-03-31T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "career": "경력",
+  "job_type": "Management"
  },
  {
   "bank": "kb",
