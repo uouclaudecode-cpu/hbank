@@ -1,35 +1,5 @@
 [
  {
-  "bank": "ibk",
-  "title": "IBK기업은행 준정규직(경비(시설관리)) 채용공고",
-  "link": "https://ibk.incruit.com",
-  "posted": "2026-12-04T23:59:00+09:00",
-  "deadline": "2026-12-21T23:59:00+09:00",
-  "via": "잡알리오",
-  "career": "경력",
-  "job_type": "무기계약직",
-  "location": "서울"
- },
- {
-  "bank": "kakao",
-  "title": "재무리스크 시스템 개발자 (계약직)",
-  "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=263314",
-  "posted": "2026-08-14T00:00:00+09:00",
-  "deadline": "2026-12-21T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "Core Banking"
- },
- {
-  "bank": "kyongnam",
-  "title": "BNK경남은행 공인회계사 채용공고(검사부 근무)",
-  "link": "https://knbank.recruiter.co.kr/career/jobs/137603",
-  "posted": "2026-12-16T00:00:00+09:00",
-  "deadline": "2026-12-21T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "career": "경력",
-  "job_type": "수시"
- },
- {
   "bank": "kb",
   "title": "[금융사기예방Unit] 2027년 상반기 파트타이머 채용공고 [전기통신금융사기 지급정지 및 피해구제]",
   "link": "https://recruit.incruit.com/kbstar/job/2612170018",
@@ -135,15 +105,6 @@
   "deadline": "2026-12-27T23:59:00+09:00",
   "via": "공식 채용사이트",
   "job_type": "정규직"
- },
- {
-  "bank": "toss",
-  "title": "General Affairs Assistant",
-  "link": "https://toss.im/career/job-detail?gh_jid=5699690003",
-  "posted": null,
-  "deadline": "2026-12-27T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "단기계약직"
  },
  {
   "bank": "toss",
@@ -381,15 +342,6 @@
  },
  {
   "bank": "toss",
-  "title": "KYC Operations Assistant",
-  "link": "https://toss.im/career/job-detail?gh_jid=5918135003",
-  "posted": null,
-  "deadline": "2026-12-27T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "단기계약직"
- },
- {
-  "bank": "toss",
   "title": "Loan Operations Manager",
   "link": "https://toss.im/career/job-detail?gh_jid=5267674003",
   "posted": null,
@@ -549,15 +501,6 @@
   "deadline": "2026-12-27T23:59:00+09:00",
   "via": "공식 채용사이트",
   "job_type": "계약직"
- },
- {
-  "bank": "toss",
-  "title": "Visual Design Assistant (Product)",
-  "link": "https://toss.im/career/job-detail?gh_jid=8224094003",
-  "posted": null,
-  "deadline": "2026-12-27T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "단기계약직"
  },
  {
   "bank": "shinhan",
@@ -961,7 +904,7 @@
  },
  {
   "bank": "woori",
-  "title": "[광주전남제주] 영업점 파트타이머 인재 Pool 상시 등록",
+  "title": "[전남광주제주] 영업점 파트타이머 인재 Pool 상시 등록",
   "link": "https://recruit.incruit.com/wooribank/job/2401050030",
   "posted": "2026-09-09T00:00:00+09:00",
   "deadline": "2027-09-15T23:59:00+09:00",
@@ -1086,6 +1029,16 @@
   "job_type": "경력"
  },
  {
+  "bank": "im",
+  "title": "[iM뱅크] 전문계약직원(AX혁신매니저) 채용 실시",
+  "link": "https://im.recruiter.co.kr/career/jobs/137810",
+  "posted": "2026-12-17T00:00:00+09:00",
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "career": "신입",
+  "job_type": "경력"
+ },
+ {
   "bank": "kbank",
   "title": "지출 담당자",
   "link": "https://kbank.recruiter.co.kr/career/jobs/134977",
@@ -1154,5 +1107,32 @@
   "via": "공식 채용사이트",
   "career": "신입",
   "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
+  "title": "General Affairs Assistant",
+  "link": "https://toss.im/career/job-detail?gh_jid=5699690003",
+  "posted": null,
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "job_type": "단기계약직"
+ },
+ {
+  "bank": "toss",
+  "title": "KYC Operations Assistant",
+  "link": "https://toss.im/career/job-detail?gh_jid=5918135003",
+  "posted": null,
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "job_type": "단기계약직"
+ },
+ {
+  "bank": "toss",
+  "title": "Visual Design Assistant (Product)",
+  "link": "https://toss.im/career/job-detail?gh_jid=8224094003",
+  "posted": null,
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "job_type": "단기계약직"
  }
 ]
