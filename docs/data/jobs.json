@@ -183,6 +183,15 @@
  },
  {
   "bank": "toss",
+  "title": "ML Engineer",
+  "link": "https://toss.im/career/job-detail?gh_jid=6118752003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
+ },
+ {
+  "bank": "toss",
   "title": "Product Manager (LLM)",
   "link": "https://toss.im/career/job-detail?gh_jid=7611090003",
   "posted": null,
@@ -681,6 +690,16 @@
   "job_type": "상시"
  },
  {
+  "bank": "kyongnam",
+  "title": "BNK경남은행 안전관리실 당직사령(보훈전형, 계약직) 신규 채용",
+  "link": "https://knbank.recruiter.co.kr/career/jobs/137989",
+  "posted": "2026-12-21T00:00:00+09:00",
+  "deadline": "2027-01-03T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "career": "신입",
+  "job_type": "특별채용"
+ },
+ {
   "bank": "kb",
   "title": "[충청·호남영업추진그룹] 27년 1월 스마트 어드바이저 채용",
   "link": "https://recruit.incruit.com/kbstar/job/2612090012",
@@ -1064,16 +1083,6 @@
   "deadline": null,
   "via": "공식 채용사이트",
   "career": "경력",
-  "job_type": "경력"
- },
- {
-  "bank": "im",
-  "title": "[iM뱅크] 전문계약직원(AX혁신매니저) 채용 실시",
-  "link": "https://im.recruiter.co.kr/career/jobs/137810",
-  "posted": "2026-12-17T00:00:00+09:00",
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "career": "신입",
   "job_type": "경력"
  },
  {
