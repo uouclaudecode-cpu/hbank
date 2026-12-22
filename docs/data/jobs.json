@@ -523,6 +523,14 @@
   "job_type": "수시"
  },
  {
+  "bank": "kb",
+  "title": "2027년 상반기 대출실행센터 퇴직직원 재채용 [일반사무 부문]",
+  "link": "https://recruit.incruit.com/kbstar/job/2612220009",
+  "posted": "2026-12-22T15:30:00+09:00",
+  "deadline": "2026-12-31T15:00:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
   "bank": "kakao",
   "title": "금융업무 지원 담당자 - 국가보훈대상자 전형 (계약직)",
   "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=238695",
@@ -633,6 +641,16 @@
   "job_type": "상시"
  },
  {
+  "bank": "im",
+  "title": "[iM뱅크] 2027년 상반기 주니어 인턴(고등학생) 모집",
+  "link": "https://im.recruiter.co.kr/career/jobs/138028",
+  "posted": "2026-12-23T00:00:00+09:00",
+  "deadline": "2027-01-03T22:00:00+09:00",
+  "via": "공식 채용사이트",
+  "career": "",
+  "job_type": "인턴"
+ },
+ {
   "bank": "kyongnam",
   "title": "BNK경남은행 안전관리실 당직사령(보훈전형, 계약직) 신규 채용",
   "link": "https://knbank.recruiter.co.kr/career/jobs/137989",
@@ -737,34 +755,6 @@
   "posted": "2026-12-17T00:00:00+09:00",
   "deadline": "2027-02-14T23:59:00+09:00",
   "via": "공식 채용사이트"
- },
- {
-  "bank": "kb",
-  "title": "[강남영업추진그룹] 27년 2월 [스마트 어드바이저] 공개채용",
-  "link": "https://recruit.incruit.com/kbstar/job/2612110004",
-  "posted": "2026-12-11T00:00:00+09:00",
-  "deadline": "2027-02-28T23:59:00+09:00",
-  "via": "공식 채용사이트"
- },
- {
-  "bank": "kbank",
-  "title": "세무 담당자",
-  "link": "https://kbank.recruiter.co.kr/career/jobs/136756",
-  "posted": "2026-12-07T00:00:00+09:00",
-  "deadline": "2027-03-31T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "career": "",
-  "job_type": "Management"
- },
- {
-  "bank": "kbank",
-  "title": "사내 변호사",
-  "link": "https://kbank.recruiter.co.kr/career/jobs/136754",
-  "posted": "2026-12-07T00:00:00+09:00",
-  "deadline": "2027-03-31T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "career": "경력",
-  "job_type": "Management"
  },
  {
   "bank": "kb",
@@ -1040,16 +1030,6 @@
  },
  {
   "bank": "kbank",
-  "title": "지출 담당자",
-  "link": "https://kbank.recruiter.co.kr/career/jobs/134977",
-  "posted": "2026-12-01T00:00:00+09:00",
-  "deadline": null,
-  "via": "공식 채용사이트",
-  "career": "",
-  "job_type": "Management"
- },
- {
-  "bank": "kbank",
   "title": "금융 후선업무 담당자",
   "link": "https://kbank.recruiter.co.kr/career/jobs/134839",
   "posted": "2026-11-26T00:00:00+09:00",
@@ -1057,6 +1037,36 @@
   "via": "공식 채용사이트",
   "career": "",
   "job_type": "Customer"
+ },
+ {
+  "bank": "kbank",
+  "title": "세무 담당자",
+  "link": "https://kbank.recruiter.co.kr/career/jobs/136756",
+  "posted": "2026-12-07T00:00:00+09:00",
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "career": "",
+  "job_type": "Management"
+ },
+ {
+  "bank": "kbank",
+  "title": "사내 변호사",
+  "link": "https://kbank.recruiter.co.kr/career/jobs/136754",
+  "posted": "2026-12-07T00:00:00+09:00",
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "career": "경력",
+  "job_type": "Management"
+ },
+ {
+  "bank": "kbank",
+  "title": "지출 담당자",
+  "link": "https://kbank.recruiter.co.kr/career/jobs/134977",
+  "posted": "2026-12-01T00:00:00+09:00",
+  "deadline": null,
+  "via": "공식 채용사이트",
+  "career": "",
+  "job_type": "Management"
  },
  {
   "bank": "kyongnam",
