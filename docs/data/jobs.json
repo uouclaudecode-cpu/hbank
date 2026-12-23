@@ -1,21 +1,5 @@
 [
  {
-  "bank": "kb",
-  "title": "[금융사기예방Unit] 2027년 상반기 파트타이머 채용공고 [전기통신금융사기 지급정지 및 피해구제]",
-  "link": "https://recruit.incruit.com/kbstar/job/2612170018",
-  "posted": "2026-12-18T15:30:00+09:00",
-  "deadline": "2026-12-23T18:00:00+09:00",
-  "via": "공식 채용사이트"
- },
- {
-  "bank": "kb",
-  "title": "[금융사기예방Unit] 파트타이머 채용 공고 (전기통신금융사기 모니터링_주중 야간)",
-  "link": "https://recruit.incruit.com/kbstar/job/2612170017",
-  "posted": "2026-12-17T18:30:00+09:00",
-  "deadline": "2026-12-23T18:00:00+09:00",
-  "via": "공식 채용사이트"
- },
- {
   "bank": "kakao",
   "title": "여신업무 도메인 개발자",
   "link": "https://kakaobank.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274478",
@@ -267,6 +251,15 @@
   "deadline": "2026-12-27T23:59:00+09:00",
   "via": "공식 채용사이트",
   "job_type": "단기계약직"
+ },
+ {
+  "bank": "toss",
+  "title": "Corporate Strategy Manager (경영 기획)",
+  "link": "https://toss.im/career/job-detail?gh_jid=6577193003",
+  "posted": null,
+  "deadline": "2026-12-27T23:59:00+09:00",
+  "via": "공식 채용사이트",
+  "job_type": "정규직"
  },
  {
   "bank": "toss",
@@ -659,6 +652,16 @@
   "via": "공식 채용사이트",
   "career": "신입",
   "job_type": "특별채용"
+ },
+ {
+  "bank": "shinhan",
+  "title": "[신한은행] 투자자산수탁부 국민연금공단 업무지원계약인력 채용",
+  "link": "https://shinhan.recruiter.co.kr/career/jobs/138099",
+  "posted": "2026-12-23T15:00:00+09:00",
+  "deadline": "2027-01-04T22:00:00+09:00",
+  "via": "공식 채용사이트",
+  "career": "경력",
+  "job_type": "수시"
  },
  {
   "bank": "kb",
