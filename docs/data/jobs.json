@@ -92,15 +92,6 @@
  },
  {
   "bank": "toss",
-  "title": "General Affairs Manager",
-  "link": "https://toss.im/career/job-detail?gh_jid=4717602003",
-  "posted": null,
-  "deadline": "2026-12-27T23:59:00+09:00",
-  "via": "공식 채용사이트",
-  "job_type": "정규직"
- },
- {
-  "bank": "toss",
   "title": "HRBP",
   "link": "https://toss.im/career/job-detail?gh_jid=5548248003",
   "posted": null,
@@ -569,14 +560,6 @@
  },
  {
   "bank": "kb",
-  "title": "(광명사거리)KB국민은행 \"영업점 텔러(파트타이머)\" 채용 공고_강남영업추진그룹",
-  "link": "https://recruit.incruit.com/kbstar/job/2609160007",
-  "posted": "2026-12-01T00:00:00+09:00",
-  "deadline": "2026-12-31T23:59:00+09:00",
-  "via": "공식 채용사이트"
- },
- {
-  "bank": "kb",
   "title": "(충청·호남)KB국민은행  기동인력반 파트타이머 상시 모집",
   "link": "https://recruit.incruit.com/kbstar/job/2607240017",
   "posted": "2026-10-13T00:00:00+09:00",
@@ -835,6 +818,14 @@
   "link": "https://recruit.incruit.com/kbstar/job/2612180005",
   "posted": "2026-12-18T00:00:00+09:00",
   "deadline": "2027-01-16T23:59:00+09:00",
+  "via": "공식 채용사이트"
+ },
+ {
+  "bank": "kb",
+  "title": "[수도권] KB국민은행 PT(스마트 어드바이저) 긴급채용(소사)",
+  "link": "https://recruit.incruit.com/kbstar/job/2612070024",
+  "posted": "2026-12-07T00:00:00+09:00",
+  "deadline": "2027-02-04T23:59:00+09:00",
   "via": "공식 채용사이트"
  },
  {
